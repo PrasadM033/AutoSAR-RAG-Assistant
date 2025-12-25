@@ -176,7 +176,7 @@ Before starting, make sure you have:
 1. **Clone and install dependencies:**
 
    ```bash
-   git clone [your-repo-url]
+   git clone https://github.com/PrasadM033/AutoSAR-RAG-Assistant 
    cd rt-aaidc-project1-template
    pip install -r requirements.txt
    ```
