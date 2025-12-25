@@ -177,7 +177,7 @@ Before starting, make sure you have:
 
    ```bash
    git clone https://github.com/PrasadM033/AutoSAR-RAG-Assistant 
-   cd rt-aaidc-project1-template
+   cd AutoSAR-RAG-Assistant
    pip install -r requirements.txt
    ```
 
