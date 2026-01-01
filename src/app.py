@@ -7,8 +7,6 @@ from vectordb import VectorDB
 from langchain_groq import ChatGroq
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_openai import ChatOpenAI
-
-
 from typing import List
 import os
 from langchain_community.document_loaders import PyPDFLoader

@@ -177,7 +177,7 @@ Before starting, make sure you have:
 
    ```bash
    git clone https://github.com/PrasadM033/AutoSAR-RAG-Assistant 
-   cd rt-aaidc-project1-template
+   cd AutoSAR-RAG-Assistant
    pip install -r requirements.txt
    ```
 
@@ -210,7 +210,7 @@ rt-aaidc-project1-template/
 │   ├── app.py           # Main RAG application (implement Steps 2, 6-7)
 │   └── vectordb.py      # Vector database wrapper (implement Steps 3-5)
 ├── data/               # Replace with your documents (Step 1)
-│   ├── *.txt          # Your text files here
+│   ├── *.pdf         # Your pdf files here
 ├── requirements.txt    # All dependencies included
 ├── .env.example       # Environment template
 └── README.md          # This guide
