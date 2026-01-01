@@ -154,7 +154,7 @@ python src/app.py
 Try these example questions:
 
 - "What is XCP?"
-- "How doea XCP works over CAN?"
+- "How does XCP works over CAN?"
 - "Does XCP supports LIN?"
 
 ---------------------------------------
